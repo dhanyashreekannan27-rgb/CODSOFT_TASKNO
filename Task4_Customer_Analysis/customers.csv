@@ -1,0 +1,14 @@
+
+CustomerID,Age,Location,TotalOrders,TotalSpent
+C001,22,Chennai,5,2500
+C002,28,Coimbatore,8,6000
+C003,35,Chennai,12,12000
+C004,45,Madurai,3,1500
+C005,24,Salem,7,4500
+C006,32,Chennai,15,18000
+C007,50,Coimbatore,4,3000
+C008,29,Madurai,10,8500
+C009,21,Chennai,2,1000
+C010,40,Salem,14,15000
+C011,26,Coimbatore,6,4000
+C012,38,Chennai,18,22000

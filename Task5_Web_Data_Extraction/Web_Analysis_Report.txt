@@ -1,0 +1,23 @@
+WEB DATA EXTRACTION REPORT
+
+                       Title      Price Rating
+count                     20  20.000000     20
+unique                    20        NaN      5
+top     A Light in the Attic        NaN    One
+freq                       1        NaN      6
+mean                     NaN  38.048500    NaN
+std                      NaN  15.135231    NaN
+min                      NaN  13.990000    NaN
+25%                      NaN  22.637500    NaN
+50%                      NaN  41.380000    NaN
+75%                      NaN  51.865000    NaN
+max                      NaN  57.250000    NaN
+
+Rating Distribution:
+Rating
+One      6
+Four     4
+Five     4
+Three    3
+Two      3
+Name: count, dtype: int64

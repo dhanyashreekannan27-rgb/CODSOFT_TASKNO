@@ -1,0 +1,35 @@
+CUSTOMER DATA ANALYSIS REPORT
+
+Customer Summary:
+             Age  TotalOrders    TotalSpent
+count  12.000000    12.000000     12.000000
+mean   32.500000     8.666667   8166.666667
+std     9.268716     5.140452   7004.327667
+min    21.000000     2.000000   1000.000000
+25%    25.500000     4.750000   2875.000000
+50%    30.500000     7.500000   5250.000000
+75%    38.500000    12.500000  12750.000000
+max    50.000000    18.000000  22000.000000
+
+Customer Segments:
+CustomerSegment
+Low Value       4
+Medium Value    4
+High Value      4
+Name: count, dtype: int64
+
+Average Spending by Location:
+Location
+Chennai       11100.000000
+Coimbatore     4333.333333
+Madurai        5000.000000
+Salem          9750.000000
+Name: TotalSpent, dtype: float64
+
+Top 5 Customers:
+   CustomerID  Age Location  TotalOrders  TotalSpent CustomerSegment
+11       C012   38  Chennai           18       22000      High Value
+5        C006   32  Chennai           15       18000      High Value
+9        C010   40    Salem           14       15000      High Value
+2        C003   35  Chennai           12       12000      High Value
+7        C008   29  Madurai           10        8500    Medium Value

@@ -1,0 +1,13 @@
+CustomerID,Age,Location,TotalOrders,TotalSpent,CustomerSegment
+C001,22,Chennai,5,2500,Low Value
+C002,28,Coimbatore,8,6000,Medium Value
+C003,35,Chennai,12,12000,High Value
+C004,45,Madurai,3,1500,Low Value
+C005,24,Salem,7,4500,Medium Value
+C006,32,Chennai,15,18000,High Value
+C007,50,Coimbatore,4,3000,Low Value
+C008,29,Madurai,10,8500,Medium Value
+C009,21,Chennai,2,1000,Low Value
+C010,40,Salem,14,15000,High Value
+C011,26,Coimbatore,6,4000,Medium Value
+C012,38,Chennai,18,22000,High Value

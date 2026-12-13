@@ -1,0 +1,10 @@
+
+Name,Age,City,Salary,Department
+Arun,22,Chennai,25000,IT
+Priya,24,Coimbatore,30000,HR
+Kavin,,Chennai,28000,IT
+Divya,23,,32000,Finance
+Arun,22,Chennai,25000,IT
+Rahul,150,Madurai,35000,IT
+Meena,25,Chennai,,HR
+Sanjay,27,Coimbatore,40000,Finance

@@ -1,0 +1,25 @@
+EXPLORATORY DATA ANALYSIS REPORT
+
+             Age        Salary
+count   7.000000      7.000000
+mean   24.285714  31571.428571
+std     1.577370   4859.943170
+min    22.000000  25000.000000
+25%    23.500000  29000.000000
+50%    24.500000  31000.000000
+75%    24.750000  33500.000000
+max    27.000000  40000.000000
+
+Department Distribution:
+Department
+IT         3
+HR         2
+Finance    2
+Name: count, dtype: int64
+
+Average Salary by Department:
+Department
+Finance    36000.000000
+HR         30500.000000
+IT         29333.333333
+Name: Salary, dtype: float64
